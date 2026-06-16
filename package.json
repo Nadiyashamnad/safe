@@ -1,0 +1,21 @@
+{
+  "name": "safe-walk-home",
+  "version": "1.0.0",
+  "description": "Safe Walk Home - Real-time solo commute safety system",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "keywords": [
+    "safety",
+    "tracking",
+    "websockets"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}
